@@ -51,5 +51,4 @@ class LinkedList:
 
         return -1
 
-    #Calculate length
-    def get_length
+    
